@@ -1,5 +1,5 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "created": "2026-10-05",
   "race_date": "2027-04-04",
   "goal": "Best feasible half-marathon performance with controlled early pacing",
@@ -570,7 +570,7 @@
       "thursday_min": 0,
       "thursday_main": "Отдых",
       "friday_min": 45,
-      "friday_main": "S: 2×6 мин / 2 мин легко, RPE 3–4",
+      "friday_main": "E",
       "run_days": [
         "Monday",
         "Wednesday",
@@ -579,8 +579,7 @@
         "Sunday"
       ],
       "quality_days": [
-        "Wednesday",
-        "Friday"
+        "Wednesday"
       ],
       "saturday_min_estimate": [
         60,
@@ -636,8 +635,16 @@
       "race_minutes_included": false,
       "optional_recovery_week": false,
       "note": "Minutes are the planned base scenario; quality is one stimulus at a time. E stays conversational; optional A is relaxed and may be omitted.",
-      "monday_main": "E",
-      "monday_effort": "Лёгкий разговорный E, RPE 2–3; первые и последние 15 минут Z1, без минимального пульса и без погони за Z2. 148–150 уд/мин — временный личный ориентир для замедления, не физиологический потолок; если не удаётся говорить полными предложениями — замедлиться."
+      "monday_main": "E с замером 25 мин в ровном лёгком темпе",
+      "monday_effort": "15 мин очень легко + 25 мин в одинаковом лёгком темпе на одном маршруте + 20 мин легко. Сравнить среднюю ЧСС и темп. При усталости или гололёде пропустить замер.",
+      "easy_benchmark": {
+        "day": "Monday",
+        "warmup_min": 15,
+        "steady_easy_min": 25,
+        "cooldown_min": 20,
+        "included_in_daily_total": true,
+        "skip_if_conditions_poor": true
+      }
     },
     {
       "week": 16,
@@ -715,8 +722,17 @@
       "race_minutes_included": false,
       "optional_recovery_week": false,
       "note": "Minutes are the planned base scenario; quality is one stimulus at a time. E stays conversational; optional A is relaxed and may be omitted.",
-      "monday_main": "E",
-      "monday_effort": "Лёгкий разговорный E, RPE 2–3; первые и последние 15 минут Z1, без минимального пульса и без погони за Z2. 148–150 уд/мин — временный личный ориентир для замедления, не физиологический потолок; если не удаётся говорить полными предложениями — замедлиться."
+      "monday_main": "E с замером 25 мин в ровном лёгком темпе",
+      "monday_effort": "15 мин очень легко + 25 мин в одинаковом лёгком темпе на одном маршруте + 20 мин легко. Сравнить среднюю ЧСС и темп. При усталости или гололёде пропустить замер.",
+      "easy_benchmark": {
+        "day": "Monday",
+        "warmup_min": 15,
+        "steady_easy_min": 25,
+        "cooldown_min": 20,
+        "included_in_daily_total": true,
+        "skip_if_conditions_poor": true
+      },
+      "sunday_guidance": "На первом блоке попробуй 5:30–5:40/км на ровном сухом участке. Если темп приходится форсировать, замедлись. Сравни темп и ЧСС первого и третьего блоков."
     },
     {
       "week": 18,
@@ -795,8 +811,17 @@
       "race_minutes_included": false,
       "optional_recovery_week": false,
       "note": "Minutes are the planned base scenario; quality is one stimulus at a time. E stays conversational; optional A is relaxed and may be omitted.",
-      "monday_main": "E",
-      "monday_effort": "Лёгкий разговорный E, RPE 2–3; первые и последние 15 минут Z1, без минимального пульса и без погони за Z2. 148–150 уд/мин — временный личный ориентир для замедления, не физиологический потолок; если не удаётся говорить полными предложениями — замедлиться."
+      "monday_main": "E с замером 25 мин в ровном лёгком темпе",
+      "monday_effort": "15 мин очень легко + 25 мин в одинаковом лёгком темпе на одном маршруте + 20 мин легко. Сравнить среднюю ЧСС и темп. При усталости или гололёде пропустить замер.",
+      "easy_benchmark": {
+        "day": "Monday",
+        "warmup_min": 15,
+        "steady_easy_min": 25,
+        "cooldown_min": 20,
+        "included_in_daily_total": true,
+        "skip_if_conditions_poor": true
+      },
+      "sunday_guidance": "Сравни оба блока по темпу и ЧСС. После восстановления проверь условия прибавки на неделе 21."
     },
     {
       "week": 20,
@@ -873,8 +898,16 @@
       "race_minutes_included": false,
       "optional_recovery_week": false,
       "note": "Minutes are the planned base scenario; quality is one stimulus at a time. E stays conversational; optional A is relaxed and may be omitted.",
-      "monday_main": "E",
-      "monday_effort": "Лёгкий разговорный E, RPE 2–3; первые и последние 15 минут Z1, без минимального пульса и без погони за Z2. 148–150 уд/мин — временный личный ориентир для замедления, не физиологический потолок; если не удаётся говорить полными предложениями — замедлиться."
+      "monday_main": "E с замером 25 мин в ровном лёгком темпе",
+      "monday_effort": "15 мин очень легко + 25 мин в одинаковом лёгком темпе на одном маршруте + 20 мин легко. Сравнить среднюю ЧСС и темп. При усталости или гололёде пропустить замер.",
+      "easy_benchmark": {
+        "day": "Monday",
+        "warmup_min": 15,
+        "steady_easy_min": 25,
+        "cooldown_min": 20,
+        "included_in_daily_total": true,
+        "skip_if_conditions_poor": true
+      }
     },
     {
       "week": 22,
@@ -914,7 +947,8 @@
       "optional_recovery_week": false,
       "note": "Minutes are the planned base scenario; quality is one stimulus at a time. E stays conversational; optional A is relaxed and may be omitted.",
       "monday_main": "E",
-      "monday_effort": "Лёгкий разговорный E, RPE 2–3; первые и последние 15 минут Z1, без минимального пульса и без погони за Z2. 148–150 уд/мин — временный личный ориентир для замедления, не физиологический потолок; если не удаётся говорить полными предложениями — замедлиться."
+      "monday_effort": "Лёгкий разговорный E, RPE 2–3; первые и последние 15 минут Z1, без минимального пульса и без погони за Z2. 148–150 уд/мин — временный личный ориентир для замедления, не физиологический потолок; если не удаётся говорить полными предложениями — замедлиться.",
+      "sunday_guidance": "Запиши темп и ЧСС каждого блока для сравнения с 14 марта."
     },
     {
       "week": 23,
@@ -994,7 +1028,8 @@
       "optional_recovery_week": false,
       "note": "Minutes are the planned base scenario; quality is one stimulus at a time. E stays conversational; optional A is relaxed and may be omitted.",
       "monday_main": "E",
-      "monday_effort": "Лёгкий разговорный E, RPE 2–3; первые и последние 15 минут Z1, без минимального пульса и без погони за Z2. 148–150 уд/мин — временный личный ориентир для замедления, не физиологический потолок; если не удаётся говорить полными предложениями — замедлиться."
+      "monday_effort": "Лёгкий разговорный E, RPE 2–3; первые и последние 15 минут Z1, без минимального пульса и без погони за Z2. 148–150 уд/мин — временный личный ориентир для замедления, не физиологический потолок; если не удаётся говорить полными предложениями — замедлиться.",
+      "sunday_guidance": "Сравни оба блока с 28 февраля по темпу и ЧСС с учётом погоды и рельефа."
     },
     {
       "week": 25,
@@ -1161,7 +1196,9 @@
         }
       },
       "description": "Optional easy-minute additions only in weeks 21–22; planning ceiling 375 min, not a physiological ceiling. No extra T/H repetitions or intensity.",
-      "activation": "No date-based activation; use base plan if any condition is not met. The optional branch applies only to weeks 21–22."
+      "activation": "No date-based activation; use base plan if any condition is not met. The optional branch applies only to weeks 21–22.",
+      "review_date": "2027-02-07",
+      "review_note": "Проверь недели 14, 15, 17 и 19. Сравни темп и ЧСС повторов H, паузы и восстановление за 48 часов. При сомнениях оставь базу."
     },
     "volume_history": {
       "10k_2026_max_recorded_week_minutes": 355,
@@ -1182,5 +1219,6 @@
     "base_plan_ceiling_note": "Пик базового плана в 360 минут — консервативный плановый выбор с учётом зарегистрированных максимумов циклов (355 минут в подготовке к 10 км 2026 года и 353,45 минуты в подготовке к полумарафону 2026 года), а не физиологический предел. Условная поздняя ветка недель 21–22 может довести объём до 375 минут после оценки восстановления и фактически выполненных тренировок.",
     "version_1_6_note": "Пересмотр после v1.5: пороговая работа к неделе 5 достигает 18 минут, длительные недель 7–9 растут до 90/95/100 минут с обязательной проверкой фактической дистанции и восстановления; условная ветка ограничена неделями 21–22 и 375 минутами."
   },
-  "version_note": "Пересмотр после v1.5: пороговая работа к неделе 5 достигает 18 минут, длительные недель 7–9 растут до 90/95/100 минут с обязательной проверкой фактической дистанции и восстановления; условная ветка ограничена неделями 21–22 и 375 минутами."
+  "version_note": "С 1 января пятница недели 14 становится лёгкой. Четыре понедельника с замером на ровном участке, первая работа H с ориентиром по темпу и проверка объёма 7 февраля. Недельные суммы сохранены.",
+  "updated": "2026-12-31"
 }
